@@ -1,0 +1,591 @@
+INSERT INTO Person VALUES
+('P001', DATE '1990-05-12', 'M', 'John', NULL, 'Doe',
+ '123 Main St', 'Dallas', '75001');
+
+INSERT INTO Person VALUES
+('P002', DATE '1985-11-23', 'F', 'Sarah', 'Anne', 'Smith',
+ '45 Oak Lane', 'Dallas', '75002');
+
+INSERT INTO Person VALUES
+('P003', DATE '1998-02-14', 'F', 'Emily', NULL, 'Brown',
+ '88 Pine St', 'Plano', '75093');
+
+INSERT INTO Person VALUES
+('P004', DATE '1975-09-30', 'M', 'David', 'Lee', 'Wilson',
+ '55 Cedar Rd', 'Plano', '75094');
+
+INSERT INTO Person VALUES
+('P005', DATE '2000-04-01', 'O', 'Alex', NULL, 'Taylor',
+ '99 Elm St', 'Frisco', '75035');
+ 
+INSERT INTO Person VALUES ('P401', DATE '1990-02-10', 'M', 'David', NULL, 'Anderson', '101 Elm St', 'Dallas', '75001');
+INSERT INTO Person VALUES ('P402', DATE '1987-08-15', 'F', 'Sophia', 'L', 'Williams', '202 Oak St', 'Austin', '73301');
+
+INSERT INTO Phone_Number VALUES ('P001', '111-111-1111');
+INSERT INTO Phone_Number VALUES ('P002', '222-222-2222');
+INSERT INTO Phone_Number VALUES ('P003', '333-333-3333');
+INSERT INTO Phone_Number VALUES ('P004', '444-444-4444');
+INSERT INTO Phone_Number VALUES ('P005', '555-555-5555');
+INSERT INTO Phone_Number VALUES ('P401', '214-555-0101');
+INSERT INTO Phone_Number VALUES ('P402', '512-555-0202');
+
+
+INSERT INTO Employee VALUES ('P001', DATE '2020-01-01', 34);
+INSERT INTO Employee VALUES ('P002', DATE '2018-03-15', 39);
+INSERT INTO Employee VALUES ('P003', DATE '2022-06-01', 26);
+INSERT INTO Employee VALUES ('P004', DATE '2010-09-01', 49);
+
+INSERT INTO Trainer VALUES ('P001');
+INSERT INTO Trainer VALUES ('P002');
+
+INSERT INTO Cataloging_Manager VALUES ('P001', DATE '2023-01-01');
+INSERT INTO Library_Supervisor VALUES ('P002');
+INSERT INTO Receptionist VALUES ('P003', 'P001');
+INSERT INTO Receptionist VALUES ('P004', 'P002');
+
+INSERT INTO Category VALUES ('Fiction');
+INSERT INTO Category VALUES ('Science');
+INSERT INTO Category VALUES ('History');
+
+INSERT INTO Publisher VALUES (1, 'Pearson');
+INSERT INTO Publisher VALUES (2, 'Harper');
+INSERT INTO Publisher VALUES (3, 'Random');
+
+INSERT INTO Book VALUES (1001, 'Fiction', 1, DATE '2020-05-10', 'Dreamscape');
+INSERT INTO Book VALUES (1002, 'Science', 2, DATE '2018-11-20', 'AstroWorld');
+INSERT INTO Book VALUES (1003, 'History', 3, DATE '2022-07-15', 'Ancients');
+
+INSERT INTO Author VALUES (10, 'Mark Twain');
+INSERT INTO Author VALUES (11, 'Alice Monroe');
+INSERT INTO Author VALUES (12, 'James Holden');
+
+INSERT INTO Authored VALUES (10, 1001);
+INSERT INTO Authored VALUES (11, 1002);
+INSERT INTO Authored VALUES (12, 1003);
+
+INSERT INTO Comments VALUES
+(TIMESTAMP '2025-03-05 10:10:00', 'P005', 1001, 5, 'Amazing read!');
+
+INSERT INTO Comments VALUES
+(TIMESTAMP '2025-03-06 14:20:00', 'P003', 1002, 4, 'Very informative.');
+
+INSERT INTO Members VALUES ('P401', DATE '2025-01-01');
+
+INSERT INTO Members VALUES ('P402', DATE '2025-01-05');
+
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P001', DATE '2024-01-15');
+
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P002', DATE '2024-02-10');
+
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P003', DATE '2024-03-05');
+
+INSERT INTO Payment_Details VALUES
+(5001, 'P001', 20240301, 15, 'credit');
+
+INSERT INTO Payment_Details VALUES
+(5002, 'P002', 20240302, 20, 'debit');
+
+INSERT INTO Payment_Details VALUES
+(5003, 'P003', 20240303, 10, 'cash');
+
+INSERT INTO Recordz VALUES
+(9001, 'P003', 'P001', 1001, DATE '2025-03-01', DATE '2025-03-15', 5001);
+
+INSERT INTO Recordz VALUES
+(9002, 'P004', 'P002', 1002, DATE '2025-03-02', DATE '2025-03-16', 5002);
+
+INSERT INTO Gold_Members VALUES ('P001');
+INSERT INTO Gold_Members VALUES ('P401');
+INSERT INTO Gold_Members VALUES ('P402');
+
+
+INSERT INTO Silver_Members VALUES ('P002');
+
+INSERT INTO Invites VALUES
+(TIMESTAMP '2025-03-10 08:00:00', 'P001', 'P005');
+
+INSERT INTO Guest_Log VALUES
+(12, TIMESTAMP '2025-03-10 08:00:00', 'P001', 'P005');
+
+INSERT INTO Library_Card VALUES
+(7001, 'P001', DATE '2025-01-01', 'Gold');
+
+INSERT INTO Library_Card VALUES
+(7002, 'P002', DATE '2025-02-01', 'Silver');
+
+INSERT INTO Promotion VALUES
+(8001, 7001, '10% off late fees');
+
+INSERT INTO Promotion VALUES
+(8002, 7002, '5% off rentals');
+
+INSERT INTO Inquiry VALUES
+(4001, 'P001', 'P001', TIMESTAMP '2025-03-01 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(4002, 'P002', 'P002', TIMESTAMP '2025-03-02 12:00:00', 'Pending', 'Silver');
+
+-- L dummy data start
+---- data for TopGoldMember view
+INSERT INTO Person VALUES ('P301', DATE '1993-04-12', 'M', 'Michael', NULL, 'Reed', '10 Birch Ln', 'Irving', '75060');
+INSERT INTO Person VALUES ('P302', DATE '1988-12-22', 'F', 'Laura', 'Jane', 'Carter', '22 Willow Dr', 'Irving', '75061');
+INSERT INTO Person VALUES ('P303', DATE '1999-07-18', 'O', 'Casey', NULL, 'Morgan', '45 Hilltop Rd', 'Irving', '75062');
+INSERT INTO Person VALUES ('P304', DATE '1985-01-20', 'F', 'Angela', 'M', 'Park', '1 Station Rd', 'Irving', '75063');
+INSERT INTO Person VALUES ('P305', DATE '1990-08-30', 'M', 'Robert', NULL, 'King', '2 Market St', 'Irving', '75064');
+
+INSERT INTO Phone_Number VALUES ('P301', '601-111-1111');
+INSERT INTO Phone_Number VALUES ('P302', '601-222-2222');
+INSERT INTO Phone_Number VALUES ('P303', '601-333-3333');
+INSERT INTO Phone_Number VALUES ('P304', '601-444-4444');
+INSERT INTO Phone_Number VALUES ('P305', '601-555-5555');
+
+INSERT INTO Employee VALUES ('P304', DATE '2017-06-01', 40);
+INSERT INTO Employee VALUES ('P305', DATE '2019-09-15', 34);
+
+INSERT INTO Trainer VALUES ('P304');
+INSERT INTO Trainer VALUES ('P305');
+
+INSERT INTO Receptionist VALUES ('P305', 'P304');
+
+INSERT INTO Members VALUES ('P301', DATE '2024-06-01');
+INSERT INTO Members VALUES ('P302', DATE '2024-06-10');
+INSERT INTO Members VALUES ('P303', DATE '2024-07-05');
+
+INSERT INTO Gold_Members VALUES ('P301');
+INSERT INTO Silver_Members VALUES ('P302');
+
+INSERT INTO Publisher VALUES (10, 'NewLeafPub');
+INSERT INTO Publisher VALUES (11, 'BrightHouse');
+
+INSERT INTO Book VALUES (3501, 'Fiction', 10, DATE '2021-01-05', 'Moonlight');
+INSERT INTO Book VALUES (3502, 'Fiction', 10, DATE '2021-02-12', 'Rivers');
+INSERT INTO Book VALUES (3503, 'Science', 11, DATE '2020-07-01', 'Quantum Intro');
+INSERT INTO Book VALUES (3504, 'Science', 11, DATE '2020-09-15', 'Stars');
+INSERT INTO Book VALUES (3505, 'History', 10, DATE '2019-05-20', 'Old Empires');
+INSERT INTO Book VALUES (3506, 'History', 10, DATE '2018-11-11', 'War Tales');
+
+INSERT INTO Payment_Details VALUES (7001, 'P301', 20250301, 0, 'cash');
+INSERT INTO Payment_Details VALUES (7002, 'P302', 20250302, 0, 'credit');
+
+-- Gold Member P301 – 6 borrows , i.e. the max
+INSERT INTO Recordz VALUES (9901, 'P305', 'P301', 3501, DATE '2025-11-21', DATE '2025-11-25', 7001);
+INSERT INTO Recordz VALUES (9902, 'P305', 'P301', 3502, DATE '2025-11-23', DATE '2025-11-27', 7001);
+INSERT INTO Recordz VALUES (9903, 'P305', 'P301', 3503, DATE '2025-11-25', DATE '2025-11-29', 7001);
+INSERT INTO Recordz VALUES (9904, 'P305', 'P301', 3504, DATE '2025-11-20', DATE '2025-11-21', 7001);
+INSERT INTO Recordz VALUES (9905, 'P305', 'P301', 3505, DATE '2025-11-21', DATE '2025-11-23', 7001);
+INSERT INTO Recordz VALUES (9906, 'P305', 'P301', 3506, DATE '2025-11-24', DATE '2025-11-25', 7001);
+INSERT INTO Recordz VALUES (9911, 'P305', 'P302', 3501, DATE '2025-03-04', DATE '2025-03-18', 7002);
+INSERT INTO Recordz VALUES (9912, 'P305', 'P302', 3502, DATE '2025-03-12', DATE '2025-03-26', 7002);
+INSERT INTO Recordz VALUES (9921, 'P305', 'P303', 3503, DATE '2025-03-02', DATE '2025-03-16', 7001);
+
+INSERT INTO Comments VALUES (TIMESTAMP '2025-03-06 10:00:00', 'P301', 3501, 5, 'Loved it!');
+
+INSERT INTO Invites VALUES (TIMESTAMP '2025-03-10 08:00:00', 'P301', 'P302');
+
+---- data for query 1, Library Supervisor
+INSERT INTO Person VALUES ('P100', DATE '1980-04-15', 'F', 'Linda', 'Grace', 'Henderson', '120 Maple Lane', 'Austin', '73301');
+INSERT INTO Employee VALUES ('P100', DATE '2025-11-02', 45);
+INSERT INTO Trainer VALUES ('P100');
+INSERT INTO Library_Supervisor VALUES ('P100');
+INSERT INTO Person VALUES ('P101', DATE '1990-10-10', 'M', 'Richard', 'Michael', 'Thompson', '114 Sticks Hill', 'Irving', '73301');
+INSERT INTO Employee VALUES ('P101', DATE '2025-10-22', 35);
+INSERT INTO Trainer VALUES ('P101');
+INSERT INTO Library_Supervisor VALUES ('P101');
+
+---- data for query 7: additional guests to be invited by Person 'P001'
+INSERT INTO Person VALUES ('P102', DATE '1990-05-05', 'M', 'Stephen', NULL, 'Wright', '867 Old Bend Creek', 'Arlington', '76001');
+INSERT INTO Person VALUES ('P201', DATE '1990-01-15', 'M', 'George', NULL, 'Doe', '123 Main St', 'Dallas', '75001');
+INSERT INTO Person VALUES ('P202', DATE '1985-06-22', 'F', 'Missy', 'A', 'Smith', '456 Oak St', 'Austin', '73301');
+INSERT INTO Person VALUES ('P203', DATE '1992-09-10', 'M', 'Mike', NULL, 'Johnson', '789 Pine St', 'Houston', '77001');
+INSERT INTO Person VALUES ('P204', DATE '1988-12-05', 'F', 'Emily', NULL, 'Brown', '321 Maple St', 'Dallas', '75201');
+INSERT INTO Person VALUES ('P205', DATE '1995-03-18', 'O', 'Alex', NULL, 'Taylor', '654 Cedar St', 'Austin', '73301');
+
+INSERT INTO Gold_Members VALUES ('P302');
+
+INSERT INTO Invites VALUES (TIMESTAMP '2025-03-10 08:00:00', 'P001', 'P102');
+INSERT INTO Invites VALUES (TIMESTAMP '2025-12-01 10:00:00', 'P301', 'P201');
+INSERT INTO Invites VALUES (TIMESTAMP '2025-12-01 10:05:00', 'P301', 'P202');
+INSERT INTO Invites VALUES (TIMESTAMP '2025-12-02 11:00:00', 'P302', 'P203');
+INSERT INTO Invites VALUES (TIMESTAMP '2025-12-02 11:15:00', 'P302', 'P204');
+INSERT INTO Invites VALUES (TIMESTAMP '2025-12-03 09:30:00', 'P301', 'P205');
+
+INSERT INTO Guest_Log VALUES (7, TIMESTAMP '2025-03-10 08:00:00', 'P001', 'P102');
+INSERT INTO Guest_Log VALUES (1, TIMESTAMP '2025-12-01 10:00:00', 'P301', 'P201');
+INSERT INTO Guest_Log VALUES (2, TIMESTAMP '2025-12-01 10:05:00', 'P301', 'P202');
+INSERT INTO Guest_Log VALUES (1, TIMESTAMP '2025-12-02 11:00:00', 'P302', 'P203');
+INSERT INTO Guest_Log VALUES (2, TIMESTAMP '2025-12-02 11:15:00', 'P302', 'P204');
+INSERT INTO Guest_Log VALUES (3, TIMESTAMP '2025-12-03 09:30:00', 'P301', 'P205');
+
+---- data for query 10: Employees who enrolled sa Gold Members within a month of being employed
+INSERT INTO Person VALUES ('P221', DATE '1990-05-12', 'M', 'Marcus', 'Wurst', 'Dawson', '123 Elm St', 'Austin', '78701');
+INSERT INTO Employee VALUES ('P221', DATE '2025-11-01', 35);
+
+INSERT INTO Person VALUES ('P222', DATE '1985-03-25', 'F', 'Jamie', NULL, 'Doctor', '456 Oak St', 'Dallas', '75201');
+INSERT INTO Employee VALUES ('P222', DATE '2025-10-15', 40);
+
+
+INSERT INTO Members VALUES ('P221', DATE '2025-11-25'); -- enrolled as gold member less than a month after being hired
+INSERT INTO Gold_Members  VALUES ('P221');
+INSERT INTO Members VALUES ('P222', DATE '2025-10-20');
+INSERT INTO Gold_Members VALUES ('P222');
+
+-- L dummy data end
+
+-- E dummy data start
+
+INSERT INTO Person VALUES
+('P600', DATE '1995-08-10', 'F', 'Linda', 'Mae', 'Johnson',
+ '500 Test Rd', 'Dallas', '75001');
+
+INSERT INTO Person VALUES
+('P601', DATE '1992-03-14', 'M', 'Thomas', NULL, 'Green',
+ '700 River Rd', 'Plano', '75094');
+
+INSERT INTO Phone_Number VALUES ('P600', '777-777-7777');
+INSERT INTO Phone_Number VALUES ('P601', '888-888-8888');
+
+INSERT INTO Members VALUES ('P600', DATE '2024-01-01');
+INSERT INTO Members VALUES ('P601', DATE '2024-02-01');
+
+INSERT INTO Silver_Members VALUES ('P600');
+INSERT INTO Silver_Members VALUES ('P601');
+
+INSERT INTO Book VALUES (9999, 'Fiction', 1, DATE '2020-01-01', 'Sample Test Book');
+
+INSERT INTO Payment_Details VALUES (9600, 'P600', 20250101, 0, 'cash');
+INSERT INTO Payment_Details VALUES (9601, 'P601', 20250101, 0, 'credit');
+
+-- P600 correct borrow months (Dec 2024 → Nov 2025)
+INSERT INTO Recordz VALUES (9801, 'P003', 'P600', 9999, DATE '2024-12-10', DATE '2024-12-20', 9600);
+INSERT INTO Recordz VALUES (9802, 'P003', 'P600', 9999, DATE '2025-01-10', DATE '2025-01-20', 9600);
+INSERT INTO Recordz VALUES (9803, 'P003', 'P600', 9999, DATE '2025-02-10', DATE '2025-02-20', 9600);
+INSERT INTO Recordz VALUES (9804, 'P003', 'P600', 9999, DATE '2025-03-10', DATE '2025-03-20', 9600);
+INSERT INTO Recordz VALUES (9805, 'P003', 'P600', 9999, DATE '2025-04-10', DATE '2025-04-20', 9600);
+INSERT INTO Recordz VALUES (9806, 'P003', 'P600', 9999, DATE '2025-05-10', DATE '2025-05-20', 9600);
+INSERT INTO Recordz VALUES (9807, 'P003', 'P600', 9999, DATE '2025-06-10', DATE '2025-06-20', 9600);
+INSERT INTO Recordz VALUES (9808, 'P003', 'P600', 9999, DATE '2025-07-10', DATE '2025-07-20', 9600);
+INSERT INTO Recordz VALUES (9809, 'P003', 'P600', 9999, DATE '2025-08-10', DATE '2025-08-20', 9600);
+INSERT INTO Recordz VALUES (9810, 'P003', 'P600', 9999, DATE '2025-09-10', DATE '2025-09-20', 9600);
+INSERT INTO Recordz VALUES (9811, 'P003', 'P600', 9999, DATE '2025-10-10', DATE '2025-10-20', 9600);
+INSERT INTO Recordz VALUES (9812, 'P003', 'P600', 9999, DATE '2025-11-10', DATE '2025-11-20', 9600);
+
+
+INSERT INTO Recordz VALUES (9821, 'P003', 'P601', 9999, DATE '2024-12-15', DATE '2024-12-25', 9601);
+INSERT INTO Recordz VALUES (9822, 'P003', 'P601', 9999, DATE '2025-01-15', DATE '2025-01-25', 9601);
+INSERT INTO Recordz VALUES (9823, 'P003', 'P601', 9999, DATE '2025-02-15', DATE '2025-02-25', 9601);
+INSERT INTO Recordz VALUES (9824, 'P003', 'P601', 9999, DATE '2025-03-15', DATE '2025-03-25', 9601);
+INSERT INTO Recordz VALUES (9825, 'P003', 'P601', 9999, DATE '2025-04-15', DATE '2025-04-25', 9601);
+INSERT INTO Recordz VALUES (9826, 'P003', 'P601', 9999, DATE '2025-05-15', DATE '2025-05-25', 9601);
+INSERT INTO Recordz VALUES (9827, 'P003', 'P601', 9999, DATE '2025-06-15', DATE '2025-06-25', 9601);
+INSERT INTO Recordz VALUES (9828, 'P003', 'P601', 9999, DATE '2025-07-15', DATE '2025-07-25', 9601);
+INSERT INTO Recordz VALUES (9829, 'P003', 'P601', 9999, DATE '2025-08-15', DATE '2025-08-25', 9601);
+INSERT INTO Recordz VALUES (9830, 'P003', 'P601', 9999, DATE '2025-09-15', DATE '2025-09-25', 9601);
+INSERT INTO Recordz VALUES (9831, 'P003', 'P601', 9999, DATE '2025-10-15', DATE '2025-10-25', 9601);
+INSERT INTO Recordz VALUES (9832, 'P003', 'P601', 9999, DATE '2025-11-15', DATE '2025-11-25', 9601);
+
+
+INSERT INTO Payment_Details VALUES (9100, 'P001', 20251201, 5, 'cash');
+
+
+INSERT INTO Recordz VALUES (
+    9101,       
+    'P003',     
+    'P001',   
+    1001,      
+    DATE '2025-12-05', 
+    DATE '2025-12-20',
+    9100        
+);
+
+INSERT INTO Payment_Details VALUES (9102, 'P002', 20251202, 8, 'credit');
+
+
+INSERT INTO Recordz VALUES (
+    9103,
+    'P004',    
+    'P002',    
+    1002,      
+    DATE '2025-12-10',
+    DATE '2025-12-24',
+    9102
+);
+
+INSERT INTO Book VALUES (7001, 'Fiction', 1, DATE '2022-01-01', 'Forgotten Tales');
+INSERT INTO Book VALUES (7002, 'Science', 2, DATE '2021-06-15', 'Silent Atoms');
+INSERT INTO Book VALUES (7003, 'History', 3, DATE '2020-09-10', 'Lost Kingdoms');
+
+INSERT INTO Payment_Details VALUES (9900, 'P001', 20251201, 10, 'cash');
+
+INSERT INTO Recordz VALUES
+(9950, 'P003', 'P001', 1001, DATE '2025-11-10', DATE '2025-11-25', 9900);
+
+INSERT INTO Person VALUES
+('P700', DATE '1994-03-20', 'F', 'Natalie', 'Rose', 'Hill',
+ '400 Maple St', 'Dallas', '75001');
+
+INSERT INTO Phone_Number VALUES ('P700', '999-999-9999');
+INSERT INTO Employee VALUES ('P700', DATE '2020-09-01', 31);
+
+INSERT INTO Trainer VALUES ('P700');  
+
+INSERT INTO Receptionist VALUES ('P700', 'P700');
+
+INSERT INTO Person VALUES
+('P701', DATE '2000-02-12', 'M', 'Evan', NULL, 'Cole',
+ '200 Cedar St', 'Dallas', '75002');
+
+INSERT INTO Phone_Number VALUES ('P701', '999-222-3333');
+
+INSERT INTO Members VALUES ('P701', DATE '2025-02-02');
+
+INSERT INTO Inquiry VALUES
+(6001, 'P701', 'P700', TIMESTAMP '2025-02-15 14:00:00', 'Resolved', 'Silver');
+
+INSERT INTO Comments VALUES
+(TIMESTAMP '2025-02-16 09:00:00', 'P701', 1001, 4, 'Great help!');
+
+INSERT INTO Person VALUES
+('P800', DATE '1990-04-02', 'M', 'Daniel', NULL, 'Clark',
+ '1 West Rd', 'Dallas', '75001');
+
+INSERT INTO Person VALUES
+('P801', DATE '1988-09-12', 'F', 'Maria', 'Elise', 'Gomez',
+ '22 South Ln', 'Plano', '75093');
+
+INSERT INTO Person VALUES
+('P802', DATE '1992-11-18', 'M', 'Jordan', NULL, 'Stone',
+ '77 North St', 'Frisco', '75035');
+
+INSERT INTO Phone_Number VALUES ('P800', '123-800-0000');
+INSERT INTO Phone_Number VALUES ('P801', '123-801-0000');
+INSERT INTO Phone_Number VALUES ('P802', '123-802-0000');
+
+INSERT INTO Employee VALUES ('P800', DATE '2017-01-01', 35);
+INSERT INTO Employee VALUES ('P801', DATE '2020-03-15', 32);
+INSERT INTO Employee VALUES ('P802', DATE '2019-05-20', 33);
+
+INSERT INTO Trainer VALUES ('P800');
+INSERT INTO Trainer VALUES ('P801');
+INSERT INTO Trainer VALUES ('P802');
+
+INSERT INTO Person VALUES
+('P810', DATE '1999-04-10', 'F', 'Hannah', NULL, 'Banks',
+ '100 Elm St', 'Dallas', '75001');
+INSERT INTO Phone_Number VALUES ('P810', '123-810-0000');
+INSERT INTO Employee VALUES ('P810', DATE '2023-01-10', 26);
+INSERT INTO Receptionist VALUES ('P810', 'P800');
+
+INSERT INTO Person VALUES
+('P811', DATE '1997-03-12', 'M', 'Luis', 'A', 'Torres',
+ '11 Vine St', 'Dallas', '75001');
+INSERT INTO Phone_Number VALUES ('P811', '123-811-0000');
+INSERT INTO Employee VALUES ('P811', DATE '2022-06-15', 28);
+INSERT INTO Receptionist VALUES ('P811', 'P800');
+
+INSERT INTO Person VALUES
+('P812', DATE '1998-12-22', 'F', 'Alyssa', NULL, 'Norton',
+ '55 Pine St', 'Plano', '75093');
+INSERT INTO Phone_Number VALUES ('P812', '123-812-0000');
+INSERT INTO Employee VALUES ('P812', DATE '2024-02-18', 25);
+INSERT INTO Receptionist VALUES ('P812', 'P800');
+
+INSERT INTO Person VALUES
+('P813', DATE '2000-07-02', 'M', 'Ethan', NULL, 'Gray',
+ '22 Cedar Rd', 'Frisco', '75035');
+INSERT INTO Phone_Number VALUES ('P813', '123-813-0000');
+INSERT INTO Employee VALUES ('P813', DATE '2023-11-10', 24);
+INSERT INTO Receptionist VALUES ('P813', 'P800');
+
+INSERT INTO Person VALUES
+('P820', DATE '1995-05-14', 'F', 'Sofia', NULL, 'Lane',
+ '33 Oak Ln', 'Dallas', '75001');
+INSERT INTO Phone_Number VALUES ('P820', '123-822-0000');
+INSERT INTO Employee VALUES ('P820', DATE '2024-04-15', 30);
+INSERT INTO Receptionist VALUES ('P820', 'P801');
+
+INSERT INTO Person VALUES
+('P822', DATE '1994-01-19', 'M', 'Marcus', NULL, 'Reid',
+ '77 Blue St', 'Plano', '75093');
+INSERT INTO Phone_Number VALUES ('P822', '123-823-0000');
+INSERT INTO Employee VALUES ('P822', DATE '2023-07-01', 31);
+INSERT INTO Receptionist VALUES ('P822', 'P801');
+
+INSERT INTO Person VALUES
+('P830', DATE '1996-10-10', 'F', 'Brianna', NULL, 'Lee',
+ '12 North Ave', 'Frisco', '75035');
+INSERT INTO Phone_Number VALUES ('P830', '123-830-0000');
+INSERT INTO Employee VALUES ('P830', DATE '2024-01-01', 29);
+INSERT INTO Receptionist VALUES ('P830', 'P802');
+
+-- E dummy data 
+
+-- H dummy data start
+-- TopFiveGold
+INSERT INTO Person VALUES
+('P901', DATE '2000-01-01', 'M', 'Mars', NULL, 'Tian',
+'200 Your St', 'Frisco', '75060');
+INSERT INTO Person VALUES
+('P902', DATE '2000-01-02', 'M', 'Yu', 'A', 'Loss',
+'201 Your St', 'Frisco', '75060');
+INSERT INTO Person VALUES
+('P903', DATE '2000-01-03', 'F', 'Pine', 'B', 'Sourch',
+'202 Your St', 'Frisco', '75060');
+INSERT INTO Person VALUES
+('P904', DATE '2000-01-04', 'F', 'Ample', 'N', 'Apple',
+'203 Your St', 'Frisco', '75060');
+INSERT INTO Person VALUES
+('P905', DATE '2000-01-05', 'M', 'Char', 'G', 'Ger',
+'204 Your St', 'Frisco', '75060');
+
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P901', DATE '2000-02-01');
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P902', DATE '2000-02-02');
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P903', DATE '2000-02-03');
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P904', DATE '2000-02-04');
+INSERT INTO Members (ID, enrollment_date) VALUES
+('P905', DATE '2000-02-05');
+
+INSERT INTO Gold_Members VALUES ('P901');
+INSERT INTO Gold_Members VALUES ('P902');
+INSERT INTO Gold_Members VALUES ('P903');
+INSERT INTO Gold_Members VALUES ('P904');
+INSERT INTO Gold_Members VALUES ('P905');
+
+INSERT INTO Author VALUES (51, 'Jake Makes');
+INSERT INTO Author VALUES (52, 'Knot Evill');
+INSERT INTO Author VALUES (53, 'Wurst Perz');
+
+INSERT INTO Publisher VALUES (25, 'Jo Books');
+INSERT INTO Publisher VALUES (26, 'Ethan Books');
+
+INSERT INTO Book VALUES (9701, 'Fiction', 25, DATE '2021-01-05', 'Log Roll 1');
+INSERT INTO Book VALUES (9702, 'Fiction', 25, DATE '2021-01-06', 'Log Roll 2');
+INSERT INTO Book VALUES (9703, 'Fiction', 25, DATE '2021-01-07', 'Log Roll 3');
+INSERT INTO Book VALUES (9704, 'Fiction', 25, DATE '2021-01-08', 'Log Roll 4');
+INSERT INTO Book VALUES (9711, 'Fiction', 26, DATE '2021-01-05', 'Evil Database');
+INSERT INTO Book VALUES (9712, 'Fiction', 26, DATE '2021-01-05', 'Evil Lawnmower');
+INSERT INTO Book VALUES (9713, 'Fiction', 26, DATE '2021-01-05', 'Evil Six');
+INSERT INTO Book VALUES (9721, 'Fiction', 25, DATE '2021-01-05', 'I Have (No) Enemies');
+
+INSERT INTO Authored VALUES (51, 9701);
+INSERT INTO Authored VALUES (51, 9702);
+INSERT INTO Authored VALUES (51, 9703);
+INSERT INTO Authored VALUES (51, 9704);
+INSERT INTO Authored VALUES (52, 9711);
+INSERT INTO Authored VALUES (52, 9712);
+INSERT INTO Authored VALUES (52, 9713);
+INSERT INTO Authored VALUES (53, 9721);
+
+INSERT INTO Payment_Details VALUES (4001, 'P901', 20250302, 0, 'credit');
+INSERT INTO Payment_Details VALUES (4002, 'P902', 20250303, 0, 'credit');
+INSERT INTO Payment_Details VALUES (4003, 'P903', 20250304, 0, 'credit');
+INSERT INTO Payment_Details VALUES (4004, 'P904', 20250305, 0, 'credit');
+INSERT INTO Payment_Details VALUES (4005, 'P905', 20250306, 0, 'credit');
+
+INSERT INTO Recordz VALUES (9701, 'P305', 'P901', 9701, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9731, 'P305', 'P901', 9701, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9732, 'P305', 'P901', 9701, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9733, 'P305', 'P901', 9701, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9734, 'P305', 'P901', 9701, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9735, 'P305', 'P901', 9701, DATE '2021-01-06', DATE '2025-03-05', 4001);
+
+INSERT INTO Recordz VALUES (9702, 'P305', 'P901', 9702, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9703, 'P305', 'P901', 9703, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9704, 'P305', 'P901', 9704, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9705, 'P305', 'P901', 9711, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9706, 'P305', 'P901', 9712, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9707, 'P305', 'P901', 9713, DATE '2021-01-06', DATE '2025-03-05', 4001);
+INSERT INTO Recordz VALUES (9708, 'P305', 'P901', 9721, DATE '2021-01-06', DATE '2025-03-05', 4001);
+
+INSERT INTO Recordz VALUES (9709, 'P305', 'P902', 9701, DATE '2021-01-07', DATE '2025-03-06', 4002);
+INSERT INTO Recordz VALUES (9710, 'P305', 'P902', 9711, DATE '2021-01-07', DATE '2025-03-06', 4002);
+INSERT INTO Recordz VALUES (9711, 'P305', 'P902', 9712, DATE '2021-01-07', DATE '2025-03-06', 4002);
+INSERT INTO Recordz VALUES (9712, 'P305', 'P902', 9713, DATE '2021-01-07', DATE '2025-03-06', 4002);
+
+INSERT INTO Recordz VALUES (9713, 'P305', 'P903', 9711, DATE '2021-01-08', DATE '2025-03-07', 4003);
+INSERT INTO Recordz VALUES (9714, 'P305', 'P903', 9712, DATE '2021-01-08', DATE '2025-03-07', 4003);
+INSERT INTO Recordz VALUES (9715, 'P305', 'P903', 9713, DATE '2021-01-08', DATE '2025-03-07', 4003);
+
+INSERT INTO Recordz VALUES (9716, 'P305', 'P904', 9711, DATE '2021-01-09', DATE '2025-03-08', 4004);
+INSERT INTO Recordz VALUES (9717, 'P305', 'P904', 9712, DATE '2021-01-09', DATE '2025-03-08', 4004);
+INSERT INTO Recordz VALUES (9720, 'P305', 'P904', 9713, DATE '2021-01-09', DATE '2025-03-08', 4004);
+
+INSERT INTO Recordz VALUES (9718, 'P305', 'P905', 9701, DATE '2021-01-10', DATE '2025-03-09', 4005);
+INSERT INTO Recordz VALUES (9719, 'P305', 'P905', 9721, DATE '2021-01-10', DATE '2025-03-09', 4005);
+
+
+-- ActiveReceptionist
+INSERT INTO Employee VALUES ('P901', DATE '2016-01-01', 38);
+INSERT INTO Employee VALUES ('P902', DATE '2017-01-01', 48);
+
+INSERT INTO Receptionist VALUES ('P901', 'P001');
+INSERT INTO Receptionist VALUES ('P902', 'P001');
+
+INSERT INTO Inquiry VALUES
+(9701, 'P901', 'P901', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9702, 'P901', 'P901', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9703, 'P901', 'P901', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9704, 'P901', 'P901', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9705, 'P901', 'P901', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9706, 'P901', 'P901', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(9711, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9712, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9713, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9714, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9715, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9716, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(9720, 'P902', 'P902', TIMESTAMP '2025-09-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9721, 'P902', 'P902', TIMESTAMP '2025-09-25 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(9722, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9723, 'P902', 'P902', TIMESTAMP '2025-11-25 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(9724, 'P902', 'P902', TIMESTAMP '2025-10-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9725, 'P902', 'P902', TIMESTAMP '2025-10-25 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(9726, 'P902', 'P902', TIMESTAMP '2025-08-25 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9727, 'P902', 'P902', TIMESTAMP '2025-08-25 11:00:00', 'Resolved', 'Gold');
+
+INSERT INTO Inquiry VALUES
+(9728, 'P902', 'P902', TIMESTAMP '2025-12-05 11:00:00', 'Resolved', 'Gold');
+INSERT INTO Inquiry VALUES
+(9729, 'P902', 'P902', TIMESTAMP '2025-12-05 11:00:00', 'Resolved', 'Gold');
+
+
+INSERT INTO Employee VALUES ('P903', DATE '2016-01-01', 41);
+INSERT INTO Trainer VALUES ('P903');
+
+INSERT INTO Cataloging_Manager VALUES ('P903', DATE '2025-12-08');
+INSERT INTO Cataloging_Manager VALUES ('P903', DATE '2025-12-05');
+INSERT INTO Cataloging_Manager VALUES ('P903', DATE '2025-11-28');
+INSERT INTO Cataloging_Manager VALUES ('P903', DATE '2025-11-21');
+INSERT INTO Cataloging_Manager VALUES ('P903', DATE '2025-11-14');
+
+-- H dummy data end
